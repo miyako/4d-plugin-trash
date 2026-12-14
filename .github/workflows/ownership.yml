@@ -4,7 +4,7 @@ on:
   push:
     branches:
       - miyako-trash-ownership-audit
-      - master
+      - main
     paths:
       - '4D Plugin API/**'
       - 'support/**'
